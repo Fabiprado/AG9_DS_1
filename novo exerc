@@ -1,0 +1,32 @@
+estoques = [10, 3, 8]
+
+for quantidade in estoques:
+    if quantidade < 5:
+        print("Atenção: estoque baixo")
+
+matriz= [[7, 8, 6],[5, 9, 10],[8, 7, 6]]
+
+print(matriz[0][1])
+
+for linha in matriz:
+    for valor in linha:
+        print(valor)
+
+estoque = [ [ 101, 10, 25.50], [102, 3, 40.00], [103, 8, 15.90] ]
+
+for produto in estoque:
+    if produto[1] < 5:
+        print("Atenção: produto com estoque baixo")
+
+estoque = [["Teclado", 10, 120.00],["Mouse", 3, 80.00],["Monitor", 2, 950.00]]
+
+for produto in estoque: 
+    if produto[1] < 5: 
+        print(f"Atenção: estoque baixo para o produto {produto[0]}") 
+
+
+
+
+
+
+
